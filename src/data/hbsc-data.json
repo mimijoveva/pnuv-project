@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "study": "HBSC — Health Behaviour in School-aged Children, циклус 2021/2022",
+    "coverage": "44 земји и региони, ~280.000 млади на возраст 11, 13 и 15 години",
+    "mkNote": "Во Северна Македонија студијата ја води Центарот за психосоцијална и кризна акција — Малинска, во соработка со МОН, БРО и УНФПА."
+  },
+  "heroStats": [
+    { "value": 10, "suffix": "%", "label": "од учениците (11–15 г.) во Македонија се малтретирани на училиште најмалку 2–3 пати месечно" },
+    { "value": 16, "suffix": "%", "label": "≈ 1 од 6 ученици во Македонија доживеале сајбер-булинг во последните месеци" },
+    { "value": 11, "suffix": "%", "label": "од младите во Европа покажуваат проблематична употреба на социјални мрежи (2022)" },
+    { "value": 36, "suffix": "%", "label": "од младите се во постојан онлајн контакт со пријателите" }
+  ],
+  "psmuTrend": {
+    "title": "Проблематична употреба на социјални мрежи — HBSC просек",
+    "labels": ["2018", "2022"],
+    "values": [7, 11],
+    "note": "Порастот од 7% на 11% за само 4 години е еден од најзагрижувачките трендови во студијата."
+  },
+  "psmuGender": {
+    "title": "Дигитални ризици по пол (HBSC 2021/22, меѓународно)",
+    "labels": ["Проблематични социјални мрежи", "Ризик од проблематичен гејминг", "Сајбер-малтретирање други (МК)"],
+    "girls": [13, 7, 10],
+    "boys": [9, 16, 15]
+  },
+  "bullyingFormsMK": {
+    "title": "Најчести форми на булинг кај учениците во Македонија (HBSC 2021/22)",
+    "labels": ["Ширење лаги и озборувања", "Навреди и прекари", "Социјално исклучување"],
+    "values": [24, 22, 15]
+  },
+  "depressiveMoodMK": {
+    "title": "Депресивно расположение кај 15-годишници во Македонија (ХБСЦ)",
+    "labels": ["Девојчиња", "Момчиња"],
+    "values": [53, 19]
+  },
+  "onlineContact": {
+    "title": "Постојан онлајн контакт со пријатели (HBSC 2021/22)",
+    "labels": ["Сите млади (просек)", "Девојчиња 15 г."],
+    "values": [36, 44]
+  },
+  "gaming": {
+    "daily": 34,
+    "fourPlusHours": 22,
+    "problematicRisk": 12
+  },
+  "familySupport": {
+    "value": 68,
+    "note": "Само 68% од младите пријавуваат висока семејна поддршка — значителен пад во однос на 2018. Училишниот притисок расте, особено кај девојчињата."
+  },
+  "sources": [
+    { "label": "HBSC International — Volume 6: Social media use and gaming (2021/22)", "url": "https://www.hbsc.org/new-who-hbsc-report-sheds-light-on-adolescent-digital-behaviours-across-europe-central-asia-and-canada/" },
+    { "label": "WHO Europe — Teens, screens and mental health (2024)", "url": "https://www.who.int/europe/news/item/25-09-2024-teens--screens-and-mental-health" },
+    { "label": "УНФПА / ХБСЦ МК — Врсничко насилство кај учениците 11–15 г. (2021/22)", "url": "https://northmacedonia.unfpa.org/en/news/rise-peer-violence-among-schoolchildren-north-macedonia-unfpa-supported-study-reveals" },
+    { "label": "ХБСЦ Северна Македонија — национална платформа", "url": "https://www.mkhbsc.com/" },
+    { "label": "HBSC Data Browser — меѓународни податоци по земја", "url": "https://data-browser.hbsc.org/" },
+    { "label": "ХЕРА — депресивно расположение кај 15-годишници (ХБСЦ)", "url": "https://makfax.com.mk/makedonija/студија-депресивни-се-53-отсто-од-девој/" }
+  ],
+  "helplines": [
+    { "name": "ХЕРА — Прв семеен центар (бесплатна психосоцијална поддршка)", "phone": "02/3200-007" },
+    { "name": "ХЕРА — Младински центар „Сакам да знам“ (Водно)", "phone": "02/3176-950" },
+    { "name": "Пријави насилство — е-адреса на МОН", "phone": "преку училишниот психолог или stopnasilstvo@mon.gov.mk" }
+  ]
+}

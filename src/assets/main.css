@@ -1,0 +1,123 @@
+/* ============================================================
+   БАЛАНСИРАЈ — дизајн систем
+   Сигнатура: дуалност ден/ноќ = офлајн/онлајн живот.
+   Ноќните (темни) секции раскажуваат за дигиталните ризици,
+   дневните (светли) — за рамнотежата, советите и поддршката.
+   ============================================================ */
+
+:root {
+  /* ноќ — онлајн светот */
+  --night: #201a3d;
+  --night-deep: #16112e;
+  --violet: #7b6cf6;
+  --violet-soft: #a99df9;
+  /* ден — офлајн светот */
+  --day: #fdf6ec;
+  --day-card: #ffffff;
+  --sun: #ffb94f;
+  --coral: #ff6f61;
+  --teal: #2ec4b6;
+  /* текст */
+  --ink: #241f3d;
+  --ink-soft: #5d5877;
+  --moon-text: #f0edff;
+  --moon-soft: #b9b3d8;
+
+  --font-display: 'Unbounded', sans-serif;
+  --font-body: 'Rubik', sans-serif;
+
+  --radius: 20px;
+  --maxw: 1080px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--day);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.2; }
+
+section { padding: 4.5rem 1.5rem; }
+
+.wrap { max-width: var(--maxw); margin: 0 auto; }
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  margin-bottom: 1rem;
+}
+
+/* ноќни секции */
+.night { background: var(--night); color: var(--moon-text); }
+.night .eyebrow { background: rgba(123, 108, 246, 0.22); color: var(--violet-soft); }
+.night h2 { color: #fff; }
+.night p.lead { color: var(--moon-soft); }
+
+/* дневни секции */
+.day-section { background: var(--day); color: var(--ink); }
+.day-section .eyebrow { background: rgba(255, 185, 79, 0.25); color: #a86a00; }
+
+.lead { font-size: 1.12rem; max-width: 46rem; }
+
+.card {
+  background: var(--day-card);
+  border-radius: var(--radius);
+  padding: 1.6rem;
+  box-shadow: 0 6px 24px rgba(36, 31, 61, 0.08);
+}
+
+.night .card {
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: none;
+  border: 1px solid rgba(169, 157, 249, 0.18);
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+  border: none;
+}
+
+button:focus-visible, a:focus-visible {
+  outline: 3px solid var(--sun);
+  outline-offset: 2px;
+}
+
+.btn {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.85rem 1.8rem;
+  border-radius: 999px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn:hover { transform: translateY(-2px); }
+
+.btn-sun { background: var(--sun); color: var(--night-deep); box-shadow: 0 6px 18px rgba(255, 185, 79, 0.4); }
+.btn-violet { background: var(--violet); color: #fff; box-shadow: 0 6px 18px rgba(123, 108, 246, 0.4); }
+
+.chart-note { font-size: 0.85rem; color: var(--ink-soft); margin-top: 0.8rem; }
+.night .chart-note { color: var(--moon-soft); }
+
+@media (max-width: 640px) {
+  section { padding: 3rem 1rem; }
+  .lead { font-size: 1rem; }
+}
